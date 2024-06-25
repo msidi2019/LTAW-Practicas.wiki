@@ -13,4 +13,6 @@ Bienvenidos a mi wiki de las prácticas de LTAW del curso 2023/2024
 * Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
-# * Licencia
+# Licencia
+![CC_BY-SA_icon svg](https://github.com/msidi2019/LTAW-Practicas/assets/105372026/3f96d9db-ef3a-4644-884d-2578c975ed1f)
+
