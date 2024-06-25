@@ -9,7 +9,9 @@ Prueba de edición
 **Texto en negrita**
 
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/Ejercicio2-img1.gif)
+![]
+![kamye-west-graduation](https://github.com/msidi2019/LTAW-Practicas/assets/105372026/12799fc9-6a4a-4e27-adb2-2339804235e3)
+
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
 * Índice de contenido: Enlaces a las diferentes secciones de la página principal
