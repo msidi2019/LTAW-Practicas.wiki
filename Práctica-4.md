@@ -12,3 +12,6 @@ En la parte inferior de la interfaz, se muestran los mensajes enviados y recibid
 
 # Funcionamiento.
 En el terminal, ejecutaremos el comando npm start para iniciar nuestra aplicación. Desde el navegador, accederemos a la dirección localhost:9000
+
+# Autor
+Muhamad Sidi Mohamed
