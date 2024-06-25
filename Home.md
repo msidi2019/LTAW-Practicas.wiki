@@ -6,7 +6,7 @@ Bienvenidos a mi wiki de las prácticas de LTAW del curso 2023/2024
 
 
 # CV
-##  Muhamad Sidi Mohamed Saleck
+1.  Muhamad Sidi Mohamed Saleck
 
 # Licencia
 ![CC_BY-SA_icon svg](https://github.com/msidi2019/LTAW-Practicas/assets/105372026/3f96d9db-ef3a-4644-884d-2578c975ed1f)
