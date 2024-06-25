@@ -1,16 +1,7 @@
-Bienvenido a mi wiki de las prácticas de LTAW del curso 2023/2024
-
-
-
-
-Prueba de edición
-
-
-**Texto en negrita**
-
-
-![]
+Bienvenidos a mi wiki de las prácticas de LTAW del curso 2023/2024
 ![kamye-west-graduation](https://github.com/msidi2019/LTAW-Practicas/assets/105372026/12799fc9-6a4a-4e27-adb2-2339804235e3)
+
+**Índice**
 
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
